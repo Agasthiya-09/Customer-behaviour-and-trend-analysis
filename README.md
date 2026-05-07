@@ -190,6 +190,11 @@ Automated inventory optimization
 **1.Train Model**:
 <img width="1550" height="485" alt="image" src="https://github.com/user-attachments/assets/4e20a3fe-4ec6-4f5a-982e-47482b31895e" />
 
+**2. Trend Analysis**
+<img width="1456" height="416" alt="image" src="https://github.com/user-attachments/assets/040361a0-83bb-46ab-b059-995f484d4cd9" />
+
+
+<img width="1527" height="408" alt="image" src="https://github.com/user-attachments/assets/2ce772eb-05e4-4be5-b9c8-5ddb850669ef" />
 
 
 
