@@ -185,6 +185,14 @@ API integration
 Automated inventory optimization
 
 
+**Outputs**:
+
+**1.Train Model**:
+<img width="1550" height="485" alt="image" src="https://github.com/user-attachments/assets/4e20a3fe-4ec6-4f5a-982e-47482b31895e" />
+
+
+
+
 **License**:
 This project is developed for educational and research purposes.
 
